@@ -1,0 +1,12 @@
+VAR
+	speed : REAL;
+	enable : BOOL := FALSE;
+	fb_regulator  : FB_regulator;
+	fb_motor  : FB_motor;
+	fb_motor2  : FB_motor;
+	counter  : INT;
+	cnt2  : INT;
+	ke : REAL;
+	Tm : REAL;
+	Tj : REAL;
+END_VAR
